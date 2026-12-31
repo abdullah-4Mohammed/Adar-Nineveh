@@ -1,6 +1,6 @@
 # Adar-Nineveh
 
-The agent citadel, where AI agents gain their skills.
+The Agents' Citadel, where AI agents gain skills and grow smarter.
 
 Adar-Nineveh is where AI models are trained in the engineering skills they need, so they grow smarter and more capable at their work. It was created by Abdullah Mohammed under the Adar AI & Cloud Solutions name.
 
@@ -32,7 +32,7 @@ Adar is the Mesopotamian name for the month of March. It marks the transition fr
 
 Nineveh was one of the greatest cities of ancient Mesopotamia and a capital of the Assyrian empire, on the banks of the Tigris. It was home to the library of Ashurbanipal, where the knowledge of earlier Mesopotamian civilisations was gathered, preserved and passed on.
 
-The name suits the service. Nineveh was a citadel of knowledge, and Adar-Nineveh is the citadel where agents gain their skills and grow smarter.
+The name suits the service. Nineveh was a citadel of knowledge, and Adar-Nineveh is the Agents' Citadel, where AI agents gain skills and grow smarter.
 
 # Ownership
 
