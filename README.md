@@ -1,28 +1,26 @@
 # Adar-Nineveh
 
-Training AI models on the skills you need.
+The agent citadel, where AI agents gain their skills.
 
-Adar-Nineveh is a training service for AI models. You choose a model and the skills it should learn, Nineveh trains it, and you receive the trained model. It was created by Abdullah Mohammed under the Adar AI & Cloud Solutions name.
+Adar-Nineveh is where AI models are trained in the engineering skills they need, so they grow smarter and more capable at their work. It was created by Abdullah Mohammed under the Adar AI & Cloud Solutions name.
 
 # What Adar-Nineveh Does
 
-You create an account, choose a model, a role and the skills you need, then start the training. Training runs on our side, so nothing is installed in your environment. When it finishes, you see how the model scored before and after training, and you download the trained model with a guide to installing and using it.
+You choose a model and the skills it should master, and Nineveh trains it. When training is complete, you see the model's score before and after training, then download the trained weights together with instructions for using them.
 
-# Roles and Skills
+# Roles It Covers
 
-Training is offered by role, and each role is made of skills. The first role is:
+Its roles include, but are not limited to:
 
-- Cloud Engineer, with skills such as platform engineering, site reliability engineering, cloud security and solution architecture
-
-More roles, such as Software Engineer and Network Engineer, are planned.
+- Cloud Engineer: platform engineering, site reliability engineering, cloud security, infrastructure automation and solution architecture
+- Network Engineer: network design, routing and switching, network security, connectivity and performance troubleshooting
+- Software Engineer: application development, debugging, code quality, testing and release delivery
 
 # What You Receive
 
-- The trained model, ready to download
-- A guide to the model: its version, the skills it learned, and how to install and use it
-- Its score before and after training
-
-The data and methods used for training stay with Adar and are never shared.
+- The trained model weights
+- Instructions for installing and using them
+- The model's score before and after training
 
 # The Name
 
@@ -32,9 +30,9 @@ Adar is the Mesopotamian name for the month of March. It marks the transition fr
 
 ## Nineveh
 
-Nineveh was one of the greatest cities of ancient Mesopotamia and a capital of the Assyrian empire, on the banks of the Tigris. It was home to the library of Ashurbanipal, where the knowledge of earlier Mesopotamian civilisations was gathered, copied and kept for those who came after.
+Nineveh was one of the greatest cities of ancient Mesopotamia and a capital of the Assyrian empire, on the banks of the Tigris. It was home to the library of Ashurbanipal, where the knowledge of earlier Mesopotamian civilisations was gathered, preserved and passed on.
 
-The name suits the service. Nineveh was where knowledge was collected and passed on, and Adar-Nineveh is where models are taught the skills they need and handed over ready to work.
+The name suits the service. Nineveh was a citadel of knowledge, and Adar-Nineveh is the citadel where agents gain their skills and grow smarter.
 
 # Ownership
 
